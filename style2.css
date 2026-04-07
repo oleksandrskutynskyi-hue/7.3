@@ -1,0 +1,62 @@
+body {
+    background-color: #fdfdfd;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #8b5a2b;
+    
+  
+    background-image: url(https://img.freepik.com/premium-photo/chicken-breast-with-fresh-vegetables-spices-cooking_266870-353.jpg?semt=ais_hybrid&w=740&q=80);
+    
+  
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.menu-container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 50px;
+    border: 1px solid #e0e0e0;
+    position: relative;
+}
+
+header h1 {
+    font-size: 3rem;
+    color: #715309;
+    margin-bottom: 40px;
+}
+
+.content {
+    display: flex;
+    justify-content: space-between;
+}
+
+.menu-items section {
+    margin-bottom: 25px;
+}
+
+h3 {
+    font-size: 1.5rem;
+    color: #040404;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+p {
+    margin: 5px 0;
+    font-weight: 500;
+}
+
+.images {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.images img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%; 
+    object-fit: cover;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
